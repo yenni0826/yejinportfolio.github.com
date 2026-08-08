@@ -1,0 +1,11 @@
+const rail = document.querySelector('#featureRail');
+document.querySelector('.next').addEventListener('click', () => rail.scrollBy({ left: rail.clientWidth * .65, behavior: 'smooth' }));
+document.querySelector('.prev').addEventListener('click', () => rail.scrollBy({ left: -rail.clientWidth * .65, behavior: 'smooth' }));
+document.querySelector('form').addEventListener('submit', (e) => { e.preventDefault(); const button = e.currentTarget.querySelector('button'); button.innerHTML = 'Message sent ✓'; button.classList.add('sent'); });
+const modal = document.querySelector('.art-modal');
+const modalArt = modal.querySelector('.modal-art');
+const closeModal = () => { modal.classList.remove('open'); modal.setAttribute('aria-hidden', 'true'); };
+document.querySelectorAll('.feature-card').forEach((card) => card.addEventListener('click', () => { modalArt.className = `modal-art ${[...card.classList].find((name) => name.startsWith('art-'))}`; modal.querySelector('.modal-title').textContent = card.dataset.work; modal.classList.add('open'); modal.setAttribute('aria-hidden', 'false'); }));
+modal.querySelector('.modal-close').addEventListener('click', closeModal);
+modal.addEventListener('click', (event) => { if (event.target === modal) closeModal(); });
+document.addEventListener('keydown', (event) => { if (event.key === 'Escape') closeModal(); });

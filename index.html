@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Juno Vélian — Illustrator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main>
+      <header class="site-header" id="top">
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="#portfolio"><span></span>Portfolio</a>
+          <a href="#about"><span></span>About</a>
+          <a href="#contact"><span></span>Contact</a>
+        </nav>
+        <a class="mark" href="#top" aria-label="Juno Vélian home"><i></i><b></b><i></i></a>
+        <div class="socials" aria-label="Social links"><a href="#contact">ig</a><a href="#contact">in</a><a href="#contact">f</a></div>
+      </header>
+
+      <section class="intro section-pad">
+        <h1><strong>Simplify,</strong> <em>Stylize,<br />Captivate.</em></h1>
+        <a class="pill" href="#portfolio">My Portfolio <span>↘</span></a>
+      </section>
+
+      <section class="featured" aria-label="Featured projects">
+        <div class="feature-rail" id="featureRail">
+          <button class="feature-card art-echo" data-work="Golden Echoes" aria-label="Enlarge Golden Echoes"><div class="card-graphic"><i></i><b></b><span></span></div></button>
+          <button class="feature-card art-curve" data-work="Moving Forms" aria-label="Enlarge Moving Forms"><div class="card-graphic"><i></i><b></b><span></span></div></button>
+          <button class="feature-card art-glyph" data-work="Botanical Glyphs" aria-label="Enlarge Botanical Glyphs"><div class="card-graphic"><i></i><b></b><span></span></div></button>
+          <button class="feature-card art-echo" data-work="Field Notes" aria-label="Enlarge Field Notes"><div class="card-graphic"><i></i><b></b><span></span></div></button>
+        </div>
+        <button class="slide-control prev" aria-label="Previous work">←</button><button class="slide-control next" aria-label="Next work">→</button>
+        <div class="categories"><span>Conceptual art</span><span>Motion-inspired design</span><span>Digital &amp; analog techniques</span><span>Mixed media</span><span>Contemporary illustration</span></div>
+      </section>
+
+      <section class="about section-pad" id="about">
+        <h2>A Glimpse of<br />the Unseen</h2>
+        <div class="about-copy"><p>Juno Vélian is a conceptual artist whose work explores the interplay of emotion and abstraction. Through a dynamic use of color and form, each piece tells a story without words, inviting viewers into a world of intuitive feeling.</p><a class="outline-pill" href="#portfolio">Learn More <span>↘</span></a></div>
+      </section>
+
+      <section class="portfolio section-pad" id="portfolio">
+        <div class="section-head"><p class="eyebrow">Selected work / 2022—2026</p><h2>Portfolio</h2></div>
+        <div class="grid">
+          <a class="project photo-project" href="project.html?work=cnpx"><div class="card-graphic"><img src="이미지/CNPx아따맘마/1.png" alt="CNPx아따맘마 project cover" /></div><h3>CNPx아따맘마</h3></a>
+          <a class="project art-echo" href="project.html?work=echoes"><div class="card-graphic"><i></i><b></b><span></span></div><h3>Golden Echoes</h3><p>Abstract digital illustrations exploring golden echoes of emotion and memory.</p></a>
+          <a class="project art-curve" href="project.html?work=moving"><div class="card-graphic"><i></i><b></b><span></span></div><h3>Moving Forms</h3><p>Shifting gestures that find softness in bold, unexpected arrangements.</p></a>
+          <a class="project art-orbit" href="project.html?work=orbit"><div class="card-graphic"><i></i><b></b><span></span></div><h3>Soft Orbit</h3><p>A play between familiar loops, rough edges and saturated pigment.</p></a>
+          <a class="project art-echo" href="project.html?work=field"><div class="card-graphic"><i></i><b></b><span></span></div><h3>Field Notes</h3><p>A painted archive of small, odd moments collected on the move.</p></a>
+          <a class="project art-glyph" href="project.html?work=bloom"><div class="card-graphic"><i></i><b></b><span></span></div><h3>After Bloom</h3><p>Playful forms blooming across a field of warm yellow light.</p></a>
+        </div>
+      </section>
+
+      <section class="contact section-pad" id="contact"><div><p class="eyebrow">Start a conversation</p><h2>Let’s make<br />something <em>alive.</em></h2></div><form><div class="form-row"><label>First name<input required placeholder="Juno" /></label><label>Last name<input required placeholder="Vélian" /></label></div><div class="form-row"><label>Email<input type="email" required placeholder="hello@example.com" /></label><label>Phone<input placeholder="+33 00 000 000" /></label></div><label>Subject<input required placeholder="What can I help with?" /></label><label>Message<textarea required placeholder="Tell me a little about your project..."></textarea></label><button class="submit" type="submit">Send message <span>↗</span></button></form></section>
+    </main>
+    <div class="art-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Expanded artwork">
+      <button class="modal-close" aria-label="Close artwork">×</button>
+      <div class="modal-art"><div class="card-graphic"><i></i><b></b><span></span></div></div>
+      <p class="modal-title"></p>
+    </div>
+    <footer><a class="footer-logo" href="#top">Juno Vélian<span>© 2026</span></a><div><a href="#portfolio">Portfolio</a><a href="#about">About</a><a href="#contact">Contact</a></div><div class="socials"><a href="#top">ig</a><a href="#top">in</a><a href="#top">f</a></div></footer>
+    <script src="script.js"></script>
+  </body>
+</html>
